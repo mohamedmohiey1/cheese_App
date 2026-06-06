@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "934870601898",
+    "project_id": "cheese-cc470",
+    "storage_bucket": "cheese-cc470.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934870601898:android:8e7ca9e6ed34ad11ddc0d3",
+        "android_client_info": {
+          "package_name": "com.example.mo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSwaYGotq64lBhnv8lVA-ZGLivHP4TuE8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
