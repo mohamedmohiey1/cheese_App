@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  direction: rtl;
+  font-family: 'Cairo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #FFFBF5;
+  color: #2D2D2D;
+  line-height: 1.6;
+}
+
+input, button, select, textarea {
+  font-family: 'Cairo', sans-serif;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Color Scheme */
+:root {
+  --primary: #C69C6D;
+  --dark: #5D4037;
+  --cream: #FFFBF5;
+  --accent: #2E7D32;
+  --surface: #FFFFFF;
+  --text: #2D2D2D;
+  --text-light: #757575;
+  --border: #EEEEEE;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
